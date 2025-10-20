@@ -1,0 +1,1 @@
+print(str(int(101,2)))
